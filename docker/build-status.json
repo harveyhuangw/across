@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-20T10:33:47Z",
+  "updated_at": "2026-11-27T10:33:48Z",
   "images": {
     "v2ray": {
       "image": "ghcr.io/harveyhuangw/v2ray",
       "version": "5.53.0",
       "release_tag": "v5.53.0",
-      "digest": "sha256:c2244c014c9f9ab2a2c976829d1fc4c435373becbba7940985f4ac07edd431bb",
-      "built_at": "2026-11-20T10:33:08Z",
+      "digest": "sha256:efab7f0375bced009be7d4a7ae4f5acd8e8e066e7bf719575611c5162cde89c7",
+      "built_at": "2026-11-27T10:33:24Z",
       "platforms": [
         "linux/386",
         "linux/amd64",
@@ -19,8 +19,8 @@
       "image": "ghcr.io/harveyhuangw/xray",
       "version": "26.11.9",
       "release_tag": "v26.11.9",
-      "digest": "sha256:1c2c4057d870d62949f8111f738a1ec25da441aaece1079528dc979f8b4dc89f",
-      "built_at": "2026-11-20T10:33:31Z",
+      "digest": "sha256:571a1b51043d28a34af4bf148fa245b5af5803f7d51e8fdf04f2941d7bc13b0a",
+      "built_at": "2026-11-27T10:33:33Z",
       "platforms": [
         "linux/386",
         "linux/amd64",
